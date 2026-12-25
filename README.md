@@ -4,7 +4,7 @@
 🔭 Developing **AI-driven embedded software** solutions for smart systems  
 🚀 Skilled in **C**, **C++**, **Python**, **IoT protocols**, and **real-time AI integration**  
 🤝 Open to collaborate on **Embedded Systems**, **IoT**, and **AI projects**  
-📫 Contact me: [ameni.frada@enstab.ucar.tn](mailto:ameni.frada@enstab.ucar.tn)  
+📫 Contact me: [amenifrada01@gmail.com](mailto:amenifrada01@gmail.com)  
 
 
 
