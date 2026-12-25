@@ -1,11 +1,11 @@
 # Hi, I'm Ameni Frada 👋  
-# 👩🏻‍💻 Advanced Electronics Nanotechnology Engineer
+# 👩🏻‍💻 Advanced Technologies Engineer
 
 🔭 Developing **AI-driven embedded software** solutions for smart systems  
 🚀 Skilled in **C**, **C++**, **Python**, **IoT protocols**, and **real-time AI integration**  
 🤝 Open to collaborate on **Embedded Systems**, **IoT**, and **AI projects**  
 📫 Contact me: [ameni.frada@enstab.ucar.tn](mailto:ameni.frada@enstab.ucar.tn)  
-⚡ Built a **real-time AI-based Predictive Energy Optimization dashboard** on **STM32** with **Streamlit**
+
 
 
 
